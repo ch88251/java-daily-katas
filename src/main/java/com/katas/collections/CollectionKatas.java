@@ -7,14 +7,10 @@ import java.util.Map;
 public class CollectionKatas {
 
     Map<String, Integer> countWords(List<String> words) {
-        // Implement the logic without using streams.
+        // Implement the logic using Map.merge
         Map<String, Integer> wordCount = new HashMap<>();
         for (String word : words) {
-            if (wordCount.containsKey(word)) {
-                wordCount.put(word, wordCount.get(word) + 1);
-            } else {
-                wordCount.put(word, 1);
-            }
+            wordCount.merge(word, 1, Integer::sum);
         }
         return wordCount;
     }
