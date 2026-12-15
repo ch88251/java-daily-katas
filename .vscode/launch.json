@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "CollectionKatas",
+      "request": "launch",
+      "mainClass": "com.katas.collections.CollectionKatas",
+      "projectName": "java-design-patterns-java-daily-katas"
+    },
+    {
+      "type": "java",
+      "name": "Debug (Launch)",
+      "request": "launch",
+      "mainClass": "",
+      "args": "",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "type": "java",
+      "name": "Run Tests",
+      "request": "launch",
+      "mainClass": "org.junit.platform.console.ConsoleLauncher",
+      "args": "--scan-classpath",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
