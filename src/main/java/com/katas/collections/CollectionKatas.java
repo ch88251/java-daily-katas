@@ -15,11 +15,4 @@ public class CollectionKatas {
         return wordCount;
     }
 
-
-    public static void main(String[] args) {
-        List<String> wordList = List.of("java", "python", "java", "cpp", "java");
-        CollectionKatas kata = new CollectionKatas();
-        Map<String, Integer> wordMap = kata.countWords(wordList);
-        System.out.println(wordMap);
-    }
 }
