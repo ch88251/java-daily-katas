@@ -1,8 +1,10 @@
 package com.katas.collections;
 
+import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.LinkedHashSet;
 
 public class CollectionKatas {
 
@@ -15,4 +17,8 @@ public class CollectionKatas {
         return wordCount;
     }
 
+    List<String> removeDuplicates(List<String> values) {
+        // Implement using a LinkedHashSet to preserve order and remove duplicates
+        return new ArrayList<>(new LinkedHashSet<>(values));
+    }
 }

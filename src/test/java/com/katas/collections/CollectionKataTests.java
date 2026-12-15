@@ -21,4 +21,13 @@ public class CollectionKataTests {
         Map<String, Integer> actual = kata.countWords(words);
         assertEquals(expected, actual);
     }
+
+    @Test
+    void shouldRemoveDuplicates() {
+        CollectionKatas kata = new CollectionKatas();
+        List<String> values = List.of("java", "python", "java", "cpp", "java");
+        List<String> expected = List.of("java", "python", "cpp");
+        List<String> actual = kata.removeDuplicates(values);
+        assertEquals(expected, actual);
+    }
 }
