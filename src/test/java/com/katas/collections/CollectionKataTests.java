@@ -30,4 +30,25 @@ public class CollectionKataTests {
         List<String> actual = kata.removeDuplicates(values);
         assertEquals(expected, actual);
     }
+
+    @Test
+    void shouldGroupEmployeesByDepartment() {
+        CollectionKatas kata = new CollectionKatas();
+        List<CollectionKatas.Employee> employees = List.of(
+            new CollectionKatas.Employee("Alice", "Engineering"),
+            new CollectionKatas.Employee("Bob", "Engineering"),
+            new CollectionKatas.Employee("Charlie", "HR")
+        );
+        Map<String, List<CollectionKatas.Employee>> expected = Map.of(
+            "Engineering", List.of(
+                new CollectionKatas.Employee("Alice", "Engineering"),
+                new CollectionKatas.Employee("Bob", "Engineering")
+            ),
+            "HR", List.of(
+                new CollectionKatas.Employee("Charlie", "HR")
+            )
+        );
+        Map<String, List<CollectionKatas.Employee>> actual = kata.groupEmployees(employees);
+        assertEquals(expected, actual);
+    }
 }
