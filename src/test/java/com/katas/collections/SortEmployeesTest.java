@@ -3,6 +3,7 @@ package com.katas.collections;
 import java.util.List;
 
 import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.BeforeAll;
 
 class SortEmployeesTest {
@@ -24,5 +25,10 @@ class SortEmployeesTest {
     void shouldSortFiveEmployees() {
         SortEmployees emp = new SortEmployees();
         List<Employee> sorted = emp.sortEmployees(employees);
+        assertEquals("Mike", sorted.get(0).name());
+        assertEquals("Susan", sorted.get(1).name());
+        assertEquals("Jim", sorted.get(2).name());
+        assertEquals("Jill", sorted.get(3).name());
+        assertEquals("Sam", sorted.get(4).name());
     }
 }
